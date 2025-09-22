@@ -1,0 +1,11 @@
+Ti ringrazio molto per la disponibilità, e scusami in anticipo se mi dilungherò un po' perché avrei molte cose da chiederti. 
+Ti faccio un elenco numerico così magari ti è più comodo:
+1. Superare il concorso è stato molto difficile? Ovviamente sono sicuro che sia stata una grande sfida, ma quanto la ritieni difficile?
+2. Cosa hai trovato, se c'è stato, di veramente difficile che col senno del poi avresti "preparato" meglio?
+3. Una volta superato il concorso, per quanto riguarda la sezione "informatica", oltre alla cyber security ci sono altri campi sui quali si può lavorare? Per esempio "sviluppo software"
+4. Una volta finito l'anno di addestramento, Roma è la città nella quale si lavora subito dopo?
+5. Per quanto riguarda il lavoro, come ti trovi? Quali sono gli orari? Sono flessibili? Su cosa lavori solitamente (ovviamente per ciò che puoi dirmi, immagino molte cose non si possano dire per privacy)? E cosa più importante, ti gratifica come lavoro?
+6. Ho visto su LinkedIn che hai fatto la tesi/tirocinio della laurea magistrale con l'Arma dei Carabinieri, prima di tutto complimenti, poi volevo chiederti: come sei riuscito a metterti in contatto con l'Arma e fare questo tirocinio? 
+7. Adesso ti vorrei chiedere qualcosa di esterno al discorso "Carabinieri": adesso ho 20 anni e devo frequentare il 2° anno di Informatica, e vengo da un diploma di perito informatico e mi sento di avere una buona preparazione a 360° gradi nel mondo dell'informatica, dallo sviluppo software, alle reti, concetti di criptografia, ecc... Ma ovviamente molti concetti sono da consolidare e molti altri da scoprire. Cosa mi consigli di studiare già da ora che ritieni molto importante (parlando in generale del mondo IT)? Invece per quanto riguarda la cyber security, da cosa mi consiglieresti di iniziare? Ho un già una buona base (da consolidare ovviamente) sul funzionamento delle reti, pila iso/osi, qualche accenno di teoria sulla criptografia, ed ho affrontato alle scuole superiore il corso CCNA 1, 2, 3 (non fatto nel migliore dei modi).
+Scusami se mi sono dilungato così tanto, ma mi è veramente difficile poter trovare una persona al tuo livello con cui poter confrontarmi. Ti ringrazio ancora un volta per la disponibilità e ti auguro una buona giornata 
+
