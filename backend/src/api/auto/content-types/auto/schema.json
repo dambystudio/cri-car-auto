@@ -1,0 +1,96 @@
+{
+  "kind": "collectionType",
+  "collectionName": "autos",
+  "info": {
+    "singularName": "auto",
+    "pluralName": "autos",
+    "displayName": "Auto",
+    "description": "Gestione del catalogo auto"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 255
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "brand": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100
+    },
+    "model": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100
+    },
+    "year": {
+      "type": "integer",
+      "required": true,
+      "min": 1900,
+      "max": 2030
+    },
+    "mileage": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "fuel": {
+      "type": "enumeration",
+      "enum": ["Benzina", "Diesel", "Ibrida", "Elettrica", "GPL", "Metano"],
+      "required": true
+    },
+    "transmission": {
+      "type": "enumeration",
+      "enum": ["Manuale", "Automatico", "Semiautomatico"],
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "description": {
+      "type": "text"
+    },
+    "features": {
+      "type": "json",
+      "description": "Array di caratteristiche e optional"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "specifications": {
+      "type": "component",
+      "repeatable": false,
+      "component": "auto.specifications"
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "metaDescription": {
+      "type": "text",
+      "maxLength": 160
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "available": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

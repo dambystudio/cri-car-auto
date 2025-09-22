@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_auto_specifications",
+  "info": {
+    "displayName": "Specifications",
+    "description": "Specifiche tecniche dell'auto"
+  },
+  "options": {},
+  "attributes": {
+    "cilindrata": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "potenza": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "accelerazione": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "velocitaMax": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "consumi": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "emissioni": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "trazione": {
+      "type": "enumeration",
+      "enum": ["Anteriore", "Posteriore", "Integrale"]
+    },
+    "porte": {
+      "type": "string",
+      "maxLength": 10
+    },
+    "posti": {
+      "type": "string",
+      "maxLength": 10
+    },
+    "bagagliaio": {
+      "type": "string",
+      "maxLength": 50
+    }
+  }
+}

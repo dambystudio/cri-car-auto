@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articolos",
+  "info": {
+    "singularName": "articolo",
+    "pluralName": "articolos",
+    "displayName": "Articolo",
+    "description": "Gestione degli articoli del blog"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 255
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "content": {
+      "type": "richtext",
+      "required": true
+    },
+    "excerpt": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "featuredImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["News", "Guide", "Consigli", "Eventi", "Promozioni"]
+    },
+    "tags": {
+      "type": "json",
+      "description": "Array di tag per l'articolo"
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "metaDescription": {
+      "type": "text",
+      "maxLength": 160
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "readTime": {
+      "type": "integer",
+      "min": 1,
+      "description": "Tempo di lettura stimato in minuti"
+    }
+  }
+}
